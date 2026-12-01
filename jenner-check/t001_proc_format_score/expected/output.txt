@@ -1,0 +1,9 @@
+                                                   The Jenner System               10:46 Tuesday, December 1, 2026     1
+
+                                         Obs    name    age    weight       sex
+
+                                          1     zxc      25      63        Male
+                                          2     vbn      45      68      Female
+                                          3     qwe      35      89      Female
+                                          4     hjk      52      50        Male
+
