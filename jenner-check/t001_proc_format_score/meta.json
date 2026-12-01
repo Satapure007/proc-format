@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_format_score",
+  "source_file": "proc format.sas",
+  "source_blob_sha": "3d5358e2b4e82f735fe8955c9e8dbc20d65cf2b7",
+  "source_commit": "ff84d3577e14840e5f61c199b5393ad4fb3b60c4",
+  "notes": "Byte-identical copy of the single script (inline datalines, PROC FORMAT value score, PROC PRINT with format); no edits; autoexec only caps obs."
+}
